@@ -70,3 +70,7 @@ Verifica que ningún archivo cambió, que los cinco paquetes son válidos, que l
 - Los audios no se publican para proteger a las personas entrevistadas.
 - No hubo una segunda codificación independiente; las historias de usuario son propuestas por validar con la ADIP.
 - Los PID son locales: estables, pero no resolubles en un servicio como Handle o DOI.
+
+## Proyecto relacionado
+
+El prototipo de visor con las capas de sectores y cuadrantes de la SSC está en [carto-visor](https://github.com/emimontuy/carto-visor) ([mapa en línea](https://emimontuy.github.io/carto-visor/)).
